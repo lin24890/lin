@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUKEY Printing - Professional Printing in Sydney</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        /* Header Styles */
+        header {
+            background: #fff;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #0066cc;
+        }
+        .search-bar {
+            display: flex;
+            margin: 10px 0;
+        }
+        .search-bar input {
+            padding: 10px;
+            border: 2px solid #0066cc;
+            border-right: none;
+            border-radius: 5px 0 0 5px;
+            width: 250px;
+        }
+        .search-bar button {
+            padding: 10px 15px;
+            background: #0066cc;
+            color: #fff;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .menu-toggle {
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #0066cc;
+        }
+        /* Hero Section Styles */
+        .hero {
+            background: #0066cc;
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            margin-bottom: 20px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn {
+            display: inline-block;
+            background: #fff;
+            color: #0066cc;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, color 0.3s;
+        }
+        .btn:hover {
+            background: #e6e6e6;
+        }
+        /* Contact Info Styles */
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+            background: #f5f5f5;
+        }
+        .contact-info a {
+            color: #333;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        /* Services Section Styles */
+        .services {
+            padding: 50px 0;
+        }
+        .services h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .service-card {
+            background: #0066cc;
+            color: #fff;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+        .service-card h3 {
+            margin-bottom: 10px;
+        }
+        .service-card ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+        /* CTA Section Styles */
+        .cta {
+            background: #0066cc;
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+        .cta h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        /* Footer Styles (可根据需求补充) */
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+            .search-bar input {
+                width: 180px;
+            }
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            .services h2 {
+                font-size: 1.5rem;
+            }
+            .cta h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">AUKEY</div>
+                <button class="menu-toggle">☰</button>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search...">
+                <button>🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Professional Printing in Sydney – Always On Time!</h1>
+            <p>We offer a complete range of printing services and solutions to commercial and residential clients.</p>
+            <a href="#" class="btn">Call Us +61 416 693 088</a>
+        </div>
+    </section>
+
+    <div class="contact-info">
+        <a href="tel:+61416693088">📞 +61 416 693 088</a>
+        <a href="mailto:info@aukeyprint.com">✉️ info@aukeyprint.com</a>
+    </div>
+
+    <section class="services">
+        <div class="container">
+            <h2>Our Most Popular Services</h2>
+            <p>#AUKEY GROUP #BUSINESSPRINT #MARKETINGPRINT</p>
+
+            <div class="service-card">
+                <h3>Small Digital Printing</h3>
+                <ul>
+                    <li>Business cards</li>
+                    <li>Flyers</li>
+                    <li>Brochures</li>
+                    <li>Booklets</li>
+                    <li>Presentation folders</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Large Format Printing</h3>
+                <ul>
+                    <li>Pull Up Banners</li>
+                    <li>A Frames & Pavement Signs</li>
+                    <li>Outdoor Banners</li>
+                    <li>Fabric Displays</li>
+                    <li>Posters & Stickers</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>UV Flatbed Printing</h3>
+                <ul>
+                    <li>Corflute Board Printing</li>
+                    <li>PVC Board Printing</li>
+                    <li>Screenboard Printing</li>
+                    <li>Recycle Board Printing</li>
+                    <li>Acrylic Board Printing</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Zund Digital Cutting</h3>
+                <ul>
+                    <li>Point of Sale Standees</li>
+                    <li>Stickers Die Cutting</li>
+                    <li>Custom Boxes</li>
+                    <li>Printed Board Cut to Shape</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>Installation Services</h3>
+                <ul>
+                    <li>Retails Signage Installation</li>
+                    <li>Window Graphics Installation</li>
+                    <li>Illuminated Signages Installation</li>
+                    <li>Building Signages Installation</li>
+                    <li>Vehicle Wrapping</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>24/7 Online Services<br>Serving Clients in Australia<br>Customize Your Design</h2>
+            <a href="#" class="btn">Call Us +61 416 693 088</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AUKEY Printing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的移动端菜单交互（可根据需求扩展）
+        const menuToggle = document.querySelector('.menu-toggle');
+        menuToggle.addEventListener('click', function() {
+            alert('Mobile menu functionality can be added here.');
+        });
+    </script>
+</body>
+</html>
